@@ -1,0 +1,13 @@
+# Comentário atalho: CTRL ;
+print("="*60)
+print("Cabeçalho")
+print("-"*60)
+print("somar")
+print(2+4)
+print("-"*60)
+print("multiplicar")
+print(2*4)
+print("subtrair")
+print(2-4)
+print("dividir")
+print(4/2)

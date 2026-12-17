@@ -1,0 +1,7 @@
+# print(f"")
+print(f"A SOMA DE 2 + 2 É: {2+2} ")
+print(f"A MULTIPLICAÇÃO DE 2*2 É: {2*2}")
+print(f"A SUBTRAÇÃO DE 2-2 É: {2-2}")
+print(f"A DIVISÃO DE 2/2 É: {2/2}")
+print(f"o resto da divisão entre 10/3 é: {10/3}")
+print(f"a divisão sem resto 10/3 é:{10//3}")
